@@ -52,6 +52,11 @@
 
 body {
   margin: 0;
+  background: #07100d; /* Infinite Gridiron ink */
+}
+
+#root {
+  border-inline-color: #1b2e23; /* was the template's light grey */
 }
 
 #root {

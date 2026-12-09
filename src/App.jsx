@@ -1,7 +1,8 @@
 import React, { useState, useRef, useEffect } from "react";
 
 /* ============================================================
-   INFINITE GRIDIRON: THE ARENA (formerly CB Gridiron Arena) — v4.0
+   INFINITE GRIDIRON: THE ARENA (formerly CB Gridiron Arena) — v4.1
+   Lives at /arena/; the Infinite Gridiron homepage is the site root.
    Rebrand: Infinite Gridiron name, crowned-infinity art, gold/emerald palette.
    Gameplay, rosters and engine untouched from v3.
    Authored fresh in-session. Full Players-sheet rosters for the
@@ -1131,7 +1132,7 @@ function DiceTray({ dice }) {
 
 /* ============ CARD ============ */
 /* ============================================================
-   CUSTOMER BUTTCHEEKS · 32-BIT RUN / THROW / CATCH ACTION SPRITES
+   INFINITE GRIDIRON · 32-BIT RUN / THROW / CATCH ACTION SPRITES
    (integrated from cb_action_sprites_dropin_snippet.jsx in the project folder)
 
    ATLAS v2 (CB_action_atlas_v2_field_ready_package): 784x2352
@@ -2399,7 +2400,7 @@ function Title({ onPlay }) {
   const serif = "Georgia, 'Times New Roman', serif";
   const rule = { height: 1, width: 44, background: GOLD, opacity: 0.6 };
   return (
-    <div style={{ minHeight: "100vh", background: INK, color: "#E9E4D3", fontFamily: "Verdana, sans-serif", textAlign: "center" }}>
+    <div style={{ minHeight: "100vh", background: INK, color: "#E9E4D3", fontFamily: "Verdana, sans-serif", textAlign: "center", position: "relative" }}>
       <style>{`
         @keyframes igRise { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: none; } }
         @keyframes igSheen { 0% { background-position: 0% 50%; } 100% { background-position: 200% 50%; } }
@@ -2416,6 +2417,7 @@ function Title({ onPlay }) {
         }
         @media (prefers-reduced-motion: reduce) { .ig-title, .ig-word { animation: none !important; } }
       `}</style>
+      <a href="/" style={{ position: "absolute", top: 14, left: 16, zIndex: 5, fontSize: 10.5, letterSpacing: 3, fontWeight: "bold", color: "#DBB96A", textDecoration: "none", background: "#07100DB3", border: "1px solid #DBB96A55", padding: "8px 12px" }}>← INFINITE GRIDIRON HOME</a>
       <div className="ig-hero">
         <div role="img" aria-label="A crowned golden infinity emblem entwined with a football above an emerald-lit stadium"
           className="ig-art" style={{ backgroundImage: `url(${HERO_ART})` }} />
@@ -2453,7 +2455,7 @@ function Title({ onPlay }) {
             called Customer Buttcheeks.
           </div>
           <a href="https://a.co/d/0c1A8XNp" target="_blank" rel="noopener noreferrer" style={{ textDecoration: "none" }}>
-            <Btn gold onClick={() => {}}>READ CUSTOMER BUTTCHEEKS ➤</Btn>
+            <Btn gold onClick={() => {}}>READ INFINITE GRIDIRON ➤</Btn>
           </a>
           <div style={{ fontSize: 8.5, color: "#5E7263", fontFamily: "Courier New, monospace", marginTop: 10, letterSpacing: 0.5 }}>
             AN OUR AMPLIFIED EARTH PRODUCTION · PATRICK FRANCIS WATERS — CROWN & COFFIN LTD / THE LUXARIUM

@@ -53,10 +53,7 @@
 body {
   margin: 0;
   background: #07100d; /* Infinite Gridiron ink */
-}
 
-#root {
-  border-inline-color: #1b2e23; /* was the template's light grey */
 }
 
 #root {
@@ -113,4 +110,9 @@ code {
   line-height: 135%;
   padding: 4px 8px;
   background: var(--code-bg);
+}
+
+/* Infinite Gridiron: dark frame instead of the template's light grey */
+#root {
+  border-inline-color: #1b2e23;
 }
